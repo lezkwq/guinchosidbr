@@ -1,5 +1,5 @@
 import { MapPin } from "lucide-react";
-import sidbrHero from "@/assets/sidbr-hero-desktop.jpg";
+import sidbrHero from "@/assets/sidbr-hero-desktop.png";
 import sidbrHeroMobile from "@/assets/sidbr-hero-mobile.jpg";
 import { COMPANY } from "@/data/guincho-sidbr";
 import { WhatsAppIcon } from "@/components/WhatsAppIcon";
